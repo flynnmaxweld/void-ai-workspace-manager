@@ -1,87 +1,16 @@
-# VOID - AI Workspace & Tab Manager
+# React + Vite
 
-## Overview
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-VOID is a Chrome extension that helps users organize tabs, reduce distractions, and improve browser productivity through intelligent workspace management.
+Currently, two official plugins are available:
 
-## Features
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-* Smart Tab Categorization
-* Focus Mode
-* Workspace Management
-* Session Restore
-* Productivity Analytics
-* AI Suggestions
-* Instant Tab Search
-* Keyboard Shortcuts
-* Chrome Tab Groups Integration
+## React Compiler
 
-## Problem Solved
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-Modern browsers become cluttered with too many tabs, making it difficult to stay focused and organized.
+## Expanding the ESLint configuration
 
-VOID helps users:
-
-* Reduce browser chaos
-* Improve focus
-* Manage workspaces efficiently
-* Restore sessions quickly
-* Track productivity metrics
-
-## Technologies Used
-
-* React.js
-* JavaScript
-* Tailwind CSS
-* Vite
-* Chrome Extension APIs
-
-## Chrome APIs Used
-
-* Tabs API
-* Storage API
-* Tab Groups API
-
-## Installation
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/flynnmaxweld/void.git
-```
-
-2. Install dependencies
-
-```bash
-npm install
-```
-
-3. Build the extension
-
-```bash
-npm run build
-```
-
-4. Open Chrome
-
-```txt
-chrome://extensions
-```
-
-5. Enable Developer Mode
-
-6. Click Load Unpacked
-
-7. Select the dist folder
-
-## Future Improvements
-
-* Cloud Sync
-* AI Workspace Detection
-* Smart Summaries
-* Cross-Device Synchronization
-* Advanced Productivity Insights
-
-## Author
-
-Flynn Maxwel D
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
