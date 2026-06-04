@@ -47,7 +47,7 @@ VOID helps users:
 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/void.git
+git clone https://github.com/flynnmaxweld/void.git
 ```
 
 2. Install dependencies
